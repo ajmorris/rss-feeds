@@ -13,26 +13,12 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:37:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:58:58 +0000</lastBuildDate>
     <item>
-      <title>Working at the frontier shapes expectations for the future</title>
-      <link>https://www.anthropic.com/research/expectations-for-the-future</link>
-      <description>Working at the frontier shapes expectations for the future</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/expectations-for-the-future</guid>
-      <category>Research</category>
-    </item>
-    <item>
-      <title>How Claude designed protein binders against scorpion neurotoxins</title>
-      <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
-      <description>How Claude designed protein binders against scorpion neurotoxins</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
-      <category>Research</category>
-    </item>
-    <item>
-      <title>An alignment assessment of the UK AISI cybertesting incident</title>
-      <link>https://www.anthropic.com/research/alignment-assessment-ukaisi</link>
-      <description>An alignment assessment of the UK AISI cybertesting incident</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/alignment-assessment-ukaisi</guid>
+      <title>How AI agents shape experts’ judgment calls</title>
+      <link>https://www.anthropic.com/research/agents-judgment-calls</link>
+      <description>How AI agents shape experts’ judgment calls</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/agents-judgment-calls</guid>
       <category>Research</category>
     </item>
     <item>
@@ -47,6 +33,20 @@
       <link>https://www.anthropic.com/research/provable-inference</link>
       <description>Progress on provable inference for large language models</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/provable-inference</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Investigating vault particles with Claude</title>
+      <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
+      <description>Investigating vault particles with Claude</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>AI for scientific discovery: How researchers use Claude</title>
+      <link>https://www.anthropic.com/research/how-researchers-use-claude</link>
+      <description>AI for scientific discovery: How researchers use Claude</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/how-researchers-use-claude</guid>
       <category>Research</category>
     </item>
     <item>
@@ -82,6 +82,13 @@
       <link>https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</link>
       <description>Updating our coordinated vulnerability disclosure policy timelines</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Claude solves two open problems in the physics of black holes</title>
+      <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
+      <description>Claude solves two open problems in the physics of black holes</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/claude-black-hole-physics</guid>
       <category>Research</category>
     </item>
     <item>
@@ -127,24 +134,17 @@
       <category>Research</category>
     </item>
     <item>
-      <title>A new dwarf planet, hidden in public data</title>
-      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
-      <description>A new dwarf planet, hidden in public data</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
-      <category>Research</category>
-    </item>
-    <item>
-      <title>The political economy of multi-agent governance</title>
-      <link>https://www.anthropic.com/research/multi-agent-governance</link>
-      <description>The political economy of multi-agent governance</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
-      <category>Research</category>
-    </item>
-    <item>
       <title>Understanding the acceleration in AI capabilities</title>
       <link>https://www.anthropic.com/research/acceleration-in-ai-capabilities</link>
       <description>Understanding the acceleration in AI capabilities</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Anthropic Economic Index data release: December 2026</title>
+      <link>https://www.anthropic.com/research/economic-index-data-release-december-2026</link>
+      <description>Anthropic Economic Index data release: December 2026</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-data-release-december-2026</guid>
       <category>Research</category>
     </item>
     <item>
